@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sign Up | Rapido Clone</title>
+
+    <link rel="icon" href="assets/icons/logo.svg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <header style="display:none">
+        <div class="container nav">
+            <a class="logo" href="index.html">
+                <div class="logo-mark">R</div>
+                Rapido<span>Ride</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html" class="">Home</a>
+                <a href="bike.html" class="">Bike Taxi</a>
+                <a href="auto.html" class="">Auto</a>
+                <a href="cab.html" class="">Cab</a>
+                <a href="about.html" class="">About Us</a>
+                <a href="contact.html" class="">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Sign Up</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a class="btn btn-outline" href="login.html">Login</a>
+                <a class="btn btn-yellow" href="signup.html">Sign Up</a>
+
+                <button class="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth">
+
+        <div class="auth-visual">
+            <a class="logo" href="index.html" style="color:#fff">
+                <div class="logo-mark">R</div>
+                Rapido<span style="color:#ffd400">Ride</span>
+            </a>
+
+            <div>
+                <h1>
+                    Join the ride,
+                    <span>get 50% off</span>
+                </h1>
+
+                <p>Create your account and book your first ride today.</p>
+
+                <div class="auth-points">
+                    <div class="auth-point">
+                        <span>🏍️</span>Bike, auto and cab rides
+                    </div>
+
+                    <div class="auth-point">
+                        <span>💸</span>Transparent demo fares
+                    </div>
+
+                    <div class="auth-point">
+                        <span>🛡️</span>Safety-first travel
+                    </div>
+                </div>
+
+                <div class="auth-img">
+                    <img
+                        src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80"
+                        alt="Riders in the city"
+                    >
+                </div>
+            </div>
+
+            <span></span>
+        </div>
+
+        <div class="auth-form-wrap">
+            <div class="auth-card">
+
+                <h2>Create Account</h2>
+                <p>It takes less than a minute.</p>
+
+                <div class="msg" id="signupMsg"></div>
+
+                <form id="signupForm" novalidate>
+
+                    <div class="field">
+                        <label for="fullname">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Your full name"
+                        >
+
+                        <div class="error-text"></div>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Mobile Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="10-digit mobile"
+                        >
+
+                        <div class="error-text"></div>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                        >
+
+                        <div class="error-text"></div>
+                    </div>
+
+                    <div class="field">
+                        <label for="password">Password</label>
+
+                        <div class="password-wrap">
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Min 8 chars, letters and numbers"
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-pass"
+                                data-target="password"
+                                aria-label="Show or hide password"
+                            >👁</button>
+                        </div>
+
+                        <div class="error-text"></div>
+                    </div>
+
+                    <div class="field">
+                        <label for="confirm">Confirm Password</label>
+
+                        <div class="password-wrap">
+                            <input
+                                type="password"
+                                id="confirm"
+                                name="confirm"
+                                placeholder="Re-enter password"
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-pass"
+                                data-target="confirm"
+                                aria-label="Show or hide password"
+                            >👁</button>
+                        </div>
+
+                        <div class="error-text"></div>
+                    </div>
+
+                    <button class="btn btn-yellow" type="submit">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <div class="auth-alt">
+                    Already have an account?
+                    <a href="login.html">Login</a>
+                    ·
+                    <a href="index.html">Home</a>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
