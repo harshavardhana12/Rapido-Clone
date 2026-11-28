@@ -1,1 +1,226 @@
 
+.booking-card {
+    background: #fff;
+    border-radius: 28px;
+    padding: 34px;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    z-index: 3;
+}
+
+.booking-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.booking-grid.full {
+    grid-template-columns: 1fr;
+}
+
+.bfield label {
+    display: block;
+    font-weight: 600;
+    font-size: .85rem;
+    margin-bottom: 8px;
+}
+
+.bfield input,
+.bfield select {
+    width: 100%;
+    padding: 15px 16px;
+    border-radius: 14px;
+    border: 1.5px solid #e5e5e5;
+    background: #fafafa;
+    font: inherit;
+    outline: none;
+    transition: .3s;
+}
+
+.bfield input:focus,
+.bfield select:focus {
+    border-color: var(--yellow);
+    box-shadow: 0 0 0 5px rgba(255, 212, 0, .2);
+    background: #fff;
+}
+
+.ride-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 26px;
+}
+
+.ride-option {
+    border: 2px solid #eee;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    transition: .35s;
+    cursor: pointer;
+    background: #fff;
+}
+
+.ride-option:hover {
+    transform: translateY(-6px);
+    border-color: var(--yellow);
+    box-shadow: var(--shadow-lg);
+}
+
+.ride-option.selected {
+    border-color: var(--yellow);
+    background: #fffbe6;
+    box-shadow: 0 0 0 5px rgba(255, 212, 0, .2);
+}
+
+.ride-option img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 14px;
+}
+
+.ride-option h4 {
+    margin-bottom: 6px;
+}
+
+.ride-option .eta {
+    color: var(--muted);
+    font-size: .85rem;
+    margin-bottom: 10px;
+}
+
+.ride-option .fare {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #111;
+}
+
+.ride-option .fare small {
+    display: block;
+    font-weight: 500;
+    color: var(--muted);
+    font-size: .78rem;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    padding: 20px;
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-box {
+    background: #fff;
+    color: #111;
+    border-radius: 24px;
+    padding: 36px;
+    max-width: 440px;
+    width: 100%;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+    animation: rise .4s ease;
+}
+
+.modal-box .icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--grad);
+    display: grid;
+    place-items: center;
+    font-size: 1.8rem;
+}
+
+.modal-box h3 {
+    margin-bottom: 10px;
+}
+
+.modal-box p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.modal-details {
+    text-align: left;
+    background: #fafafa;
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 22px;
+    font-size: .9rem;
+}
+
+.modal-details div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.modal-details b {
+    color: #111;
+}
+
+.faq {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+.faq-q {
+    width: 100%;
+    background: none;
+    border: 0;
+    padding: 20px 24px;
+    text-align: left;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 1rem;
+}
+
+.faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: .4s;
+    color: var(--muted);
+    padding: 0 24px;
+}
+
+.faq-item.open .faq-a {
+    max-height: 220px;
+    padding-bottom: 20px;
+}
+
+.faq-item.open .faq-q span {
+    transform: rotate(45deg);
+}
+
+.faq-q span {
+    transition: .3s;
+    font-size: 1.3rem;
+    color: var(--yellow);
+}
